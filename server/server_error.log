@@ -1,0 +1,28 @@
+Error: Cast to string failed for value "{
+  desc: 'Got gift',
+  amount: 50,
+  category: 'Gift',
+  type: 'income',
+  isNeed: false,
+  date: 2025-11-28T18:20:55.758Z,
+  story_pending: true,
+  story_image_url: ''
+}" (type Object) at path "transactions"
+Stack: CastError: Cast to string failed for value "{
+  desc: 'Got gift',
+  amount: 50,
+  category: 'Gift',
+  type: 'income',
+  isNeed: false,
+  date: 2025-11-28T18:20:55.758Z,
+  story_pending: true,
+  story_image_url: ''
+}" (type Object) at path "transactions"
+    at SchemaString.cast (/Users/sarthakkanade/Desktop/FinWise/server/node_modules/mongoose/lib/schema/string.js:609:11)
+    at SchemaType.applySetters (/Users/sarthakkanade/Desktop/FinWise/server/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at Proxy._cast (/Users/sarthakkanade/Desktop/FinWise/server/node_modules/mongoose/lib/types/array/methods/index.js:257:55)
+    at Proxy._mapCast (/Users/sarthakkanade/Desktop/FinWise/server/node_modules/mongoose/lib/types/array/methods/index.js:270:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/Users/sarthakkanade/Desktop/FinWise/server/node_modules/mongoose/lib/types/array/methods/index.js:704:21)
+    at /Users/sarthakkanade/Desktop/FinWise/server/routes/chat.js:36:31
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

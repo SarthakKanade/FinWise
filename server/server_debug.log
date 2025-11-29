@@ -1,0 +1,19 @@
+NewTransaction: {
+  "desc": "Received a gift",
+  "amount": 50,
+  "category": "Gift",
+  "transaction_type": "income",
+  "isNeed": false,
+  "date": "2025-11-28T18:22:09.282Z",
+  "story_pending": true,
+  "story_image_url": ""
+}
+Schema: {
+  "date": {},
+  "story_image_url": {
+    "default": ""
+  },
+  "story_pending": {
+    "default": false
+  }
+}
